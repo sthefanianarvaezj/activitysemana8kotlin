@@ -1,0 +1,6 @@
+C:\Users\nn\AndroidStudioProjects\MyApplication\app\src\main\java\com\example\myapplication\ui\theme\Color.kt
+C:\Users\nn\AndroidStudioProjects\MyApplication\app\src\main\java\com\example\myapplication\ui\theme\Type.kt
+C:\Users\nn\AndroidStudioProjects\MyApplication\app\src\main\java\com\example\myapplication\AboutActivity.kt
+C:\Users\nn\AndroidStudioProjects\MyApplication\app\src\main\java\com\example\myapplication\MainActivity.kt
+C:\Users\nn\AndroidStudioProjects\MyApplication\app\src\main\java\com\example\myapplication\ServicesActivity.kt
+C:\Users\nn\AndroidStudioProjects\MyApplication\app\src\main\java\com\example\myapplication\ui\theme\Theme.kt
